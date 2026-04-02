@@ -1,2 +1,5 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿string[] words = { "hello", "i'm", "eddy" }; 
+foreach (string word in words)
+{
+    Console.WriteLine(word); 
+}
